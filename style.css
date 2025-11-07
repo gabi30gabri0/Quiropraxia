@@ -1,0 +1,270 @@
+header {
+    background-color: #650ca0;
+    color: #fff;
+    height: 300px;
+    padding: 10px 0;
+    position: relative;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    height: 300px;
+}
+
+.cabecalho_botoes {
+    display: flex;
+    list-style: none;
+}
+
+.cabecalho_botoes li {
+    margin-left: 20px;
+}
+
+.cabecalho_botoes li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.titulo {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://i.postimg.cc/HL8mDr74/Whats-App-Image-2025-09-08-at-10-45-08.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding-top: 80px;
+}
+
+.titulo h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.titulo p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #650ca0;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 10px;
+    display: inline-block;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #1aef1a;
+}
+
+.procedimentos {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.procedimentos h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #2c3e50;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.cartao {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-10px);
+}
+
+.cartao h3 {
+    color: #5d1abc;
+    margin-bottom: 10px;
+}
+
+.cartao ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.cartao li {
+    margin: 5px 0;
+}
+
+.avaliacoes {
+    padding: 80px 0;
+    background-color: #ecf0f1;
+    text-align: center;
+}
+
+.avaliacoes h2 {
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #2c3e50;
+}
+
+.testemunhas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.comentarios {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 350px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.comentarios {
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.agendamento {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.agendamento h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #2c3e50;
+}
+
+.agendamento p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.agendamento form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: grid;
+    gap: 15px;
+}
+
+.agendamento input,
+.agendamento select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.agendamento button {
+    margin-top: 10px;
+}
+
+.contato {
+    padding: 80px 0;
+    background-color: #ecf0f1;
+}
+
+.contato h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #2c3e50;
+}
+
+.info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.local, .contato-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.local iframe {
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.contato-info p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.contato-info i {
+    color: #1abc9c;
+    margin-right: 10px;
+}
+
+.whatsapp-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 100;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.1);
+    background-color: #20b95c;
+}
+
+footer {
+    background-color: #650ca0;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        margin-top: 15px;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+}

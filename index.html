@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Clínica de Quiropraxia - Bem-Estar e Saúde</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="Heitor (1) (1).png" alt="logo" class="logo">
+            <nav>
+                <ul class="cabecalho_botoes">
+                    <li class="lista_link"><a href="#home">Início</a></li>
+                    <li class="lista_link"><a href="#procedimentos">Procedimentos</a></li>
+                    <li class="lista_link"><a href="#avaliacoes">Avaliações</a></li>
+                    <li class="lista_link"><a href="#agendamento">Agendamento</a></li>
+                    <li class="lista_link"><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="titulo">
+        <div class="container">
+            <h2>Bem-vindo à Clínica Heitor Teixeira</h2>
+            <p>Tratamentos naturais para alívio da dor, bem-estar e qualidade de vida.</p>
+            <a href="#procedimentos" class="btn">Conheça nossos tratamentos</a>
+        </div>
+    </section>
+
+    <section id="procedimentos" class="procedimentos">
+        <div class="container">
+            <h2>Nossos Procedimentos</h2>
+            <div class="cards">
+                <div class="cartao">
+                    <h3>Quiropraxia</h3>
+                    <p>Ajustes manuais da coluna vertebral para restaurar o alinhamento natural e melhorar o funcionamento do sistema nervoso.</p>
+                    <ul>
+                        <li>Alívio de dores nas costas e pescoço</li>
+                        <li>Melhora da postura</li>
+                        <li>Redução de dores de cabeça</li>
+                    </ul>
+                </div>
+                <div class="cartao">
+                    <h3>Ventosa</h3>
+                    <p>Uso de copos de silicone ou vidro para criar vácuo na pele, melhorando a circulação e aliviando tensões musculares.</p>
+                    <ul>
+                        <li>Desintoxicação local</li>
+                        <li>Alívio de dores musculares</li>
+                        <li>Estimulação da circulação sanguínea</li>
+                    </ul>
+                </div>
+                <div class="cartao">
+                    <h3>Liberação Miofascial</h3>
+                    <p>Técnica manual que libera tensões profundas na fáscia e nos músculos, restaurando a mobilidade.</p>
+                    <ul>
+                        <li>Redução de dores crônicas</li>
+                        <li>Melhora da flexibilidade</li>
+                        <li>Recuperação de lesões</li>
+                    </ul>
+                </div>
+                <div class="cartao">
+                    <h3>Bandagem Neuromuscular</h3>
+                    <p>Aplicação de fitas elásticas para suporte muscular sem limitar o movimento.</p>
+                    <ul>
+                        <li>Suporte muscular sem imobilização</li>
+                        <li>Redução de inchaço</li>
+                        <li>Promoção da drenagem linfática</li>
+                    </ul>
+                </div>
+                <div class="cartao">
+                    <h3>Auriculoterapia</h3>
+                    <p>Estimulação de pontos na orelha que se conectam a diferentes partes do corpo, baseada na medicina tradicional chinesa.</p>
+                    <ul>
+                        <li>Controle de dores</li>
+                        <li>Redução do estresse e ansiedade</li>
+                        <li>Auxílio no emagrecimento e desintoxicação</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="avaliacoes" class="avaliacoes">
+        <div class="container">
+            <h2>O que nossos pacientes dizem</h2>
+            <div class="testemunhas">
+                <div class="comentarios">
+                    <p>"Após meses com dor nas costas, a quiropraxia mudou minha vida. Recomendo a todos!"</p>
+                    <strong>— Ana Silva</strong>
+                </div>
+                <div class="comentarios">
+                    <p>"A liberação miofascial foi incrível! Alívio imediato e duradouro."</p>
+                    <strong>— Carlos Mendes</strong>
+                </div>
+                <div class="comentarios">
+                    <p>"A auriculoterapia me ajudou a controlar a ansiedade. Sensacional!"</p>
+                    <strong>— Juliana Ribeiro</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="agendamento" class="agendamento">
+        <div class="container">
+            <h2>Agende sua Consulta</h2>
+            <p>Escolha o procedimento e marque seu horário com nossos especialistas.</p>
+            <form id="appointment-form">
+                <input type="text" name="nome" placeholder="Seu nome" required>
+                <input type="email" name="email" placeholder="Seu e-mail" required>
+                <input type="tel" name="telefone" placeholder="Seu telefone" required>
+                <select name="procedimento" required>
+                    <option value="">Selecione um procedimento</option>
+                    <option value="quiropraxia">Quiropraxia</option>
+                    <option value="ventosa">Ventosa</option>
+                    <option value="liberacao">Liberação Miofascial</option>
+                    <option value="bandagem">Bandagem Neuromuscular</option>
+                    <option value="auriculoterapia">Auriculoterapia</option>
+                    <option value="Completa">COMPLETA Quiropraxia Ventosa Liberação miofascial</option>
+                </select>
+                <input type="datetime-local" name="data" required>
+                <button type="submit" class="btn">Agendar</button>
+            </form>
+            <div id="confirmation-message" style="display: none; margin-top: 20px;">
+                <p><strong>Agendamento confirmado! Entraremos em contato em breve.</strong></p>
+            </div>
+        </div>
+    </section>
+    
+    <script>
+        document.getElementById('appointment-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            document.getElementById('confirmation-message').style.display = 'block';
+            this.reset();
+        });
+    </script>
+
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Localização e Contato</h2>
+            <div class="info">
+                <div class="local">
+                    <h3>📍 Onde estamos</h3>
+                    <p>Rua Joao Tenczuk N°29 - Centro<br>Itaperuçu PR - 83560-016</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.4025299697537!2d-49.357943424574245!3d-25.22336377769413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dcd80d5686ec31%3A0x69f7fbc66de65cfe!2sR.%20Jo%C3%A3o%20Temczuk%20-%20Vila%20Res.%20Avelino%20Tome%2C%20Itaperu%C3%A7u%20-%20PR%2C%2083560-000%2C%20Brasil!5e0!3m2!1spt-BR!2sus!4v1757597488699!5m2!1spt-BR!2sus" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="contato-info">
+                    <h3>📞 Entre em contato</h3>
+                    <p><i class="fas fa-phone"></i> (41) 98801-0507</p>
+                    <p><i class="fas fa-envelope"></i>heitorteixeirageffer@gmail.com</p>
+                    <p><i class="fas fa-clock"></i> Seg a Sex: 13h às 20h | Sáb: 8h às 18h</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/5541988010507" target="_blank" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Clínica Heitor Teixeira. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
